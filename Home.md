@@ -62,6 +62,45 @@ Step 5:
   
    
 # Test Results
+Results for Part 1-Series Circuit, Step 5 from Assembly Procedures 
+
+| Resistor | Voltage Drop | Current |
+| -------- | ------------ | ------- |
+| R1       | 1.203 V      | ------- |
+| R2       | 2.665 V      | ------- |
+| R3       | 6.135 V      | ------- |
+| -------- | ------------ | 1.23 mA |
+
+Results from Part 2-Parallel Circuit 
+| Current  | Measured Value | 
+| -------- | ------------   | 
+| I1       | 1.82 mA        | 
+| I2/3     | 0.18 mA        | 
+| I4       | 0.03 mA        | 
+| I5/L     | 1.40 mA.       |
+| -------- | ------------   | 
+
+The currents are labeled on this figure accordingly: 
+<img width="408" alt="image" src="https://github.com/user-attachments/assets/f5fed524-915d-4892-bbd1-c68ee664c991" />
+
+Figure #: Parallel circuit with the currents labeled. 
+
+Results from Part 2-Parallel Circuit
+| Voltage  | Measured Value | Calculated Voltages |
+| -------- | ------------   | ------------------- |
+| V1       | 8.45 V         | 8.534 V             |
+| V2       | 3.536 V        | 3.74 V              |
+| V3       | 3.538 V        | 3.68 V              |
+| V4       | 3.537 V        | 3.08 V              |
+| -------- | ------------   | ------------------- |
+
+Results from Part 2-Parallel Circuit
+| -------- | Measured Value | Calculated |
+| -------- | ------------   | -----------|
+| VTH      | 9.69 V         | 11.76V     |
+| IN       | 2.58 mA        | 2.53 mA    |
+| RTH/RN   | 3.784 kOhms    | 4.607 kOhms|
+| -------- | ------------   | ---------- |
 
 
 # Discussion
