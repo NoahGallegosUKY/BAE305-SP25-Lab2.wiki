@@ -8,15 +8,49 @@ The objective of this lab was to gain hands-on experience with series and parall
 
 # Materials
 List materials used in the lab (not the testing equipment, but that used to build the lab project)
-4 Resistors, 4 Capacitors
+8 Resistors, Solder Protoboard, Soldering Station, small piece of solder, wires 
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
+Step 1: The first step of this lab included using the Fluke DMM to record the resistor values to see how accurate the DMM was. 
+
+Step 2: The second step was to build the first circuit that will be shown below, using the soldering kit. The steps to solder a breadboard in depth will be located in the test procedures. The soldering station needs to be set to 700 degrees Celsius to heat up. 
+
+<img width="206" alt="image" src="https://github.com/user-attachments/assets/b9f2a4c4-0a2a-4399-9a07-2c9809e1864d" /> 
+
+Figure 1: An image showing the schematic for the first circuit to be soldered. 
+
+Step 3: Tin the soldering iron by first placing the soldering iron on the dry brass wool, then use the solder and touch the tip of the soldering iron to the solder to apply a small bead of solder to the tip. 
+
+Step 4: Build the circuit in the protoboard and flip the protoboard upside down to prepare to solder. Then, using the solder and soldering iron, place the solder  in connection with the component you want to solder and move the tip to the solder, this will create a cone-shaped bead that will adhere to the component and protoboard, successfully soldering the component to the board. At the end, make sure to solder one end of the two wires to the terminals of R1 and R3 in order to connect the power supply. 
+
+<img width="606" alt="image" src="https://github.com/user-attachments/assets/1d15cbda-3753-49db-82ed-a16ed4079559" />
+
+Figure 2: The successful soldered breadboard with the cone-shaped beads of solder.
+
+<img width="611" alt="image" src="https://github.com/user-attachments/assets/939eaff2-fe27-4b02-8974-18bf1727a5b9" />
+
+Figure 3: The front side of the circuit that is successfully soldered. 
+
+Step 4: The fourth step involves measuring the values of the soldered breadboard components. First, set the DC Power Supply to 10VDC and connect it to the circuit. You will do this by connecting the ground and power leads to the wires that are unconnected. 
+
+<img width="606" alt="image" src="https://github.com/user-attachments/assets/65d07681-6903-41f0-8aa0-917f5d872ed9" />
+
+Figure 4: This image shows how to connect the DMM and DC power supply to the soldered breadboard to read the values. **Note, the DMM in the photo is turned off, but to measure the voltage drop you would move the DMM dial to the V with the straight line above it and click the yellow button to switch to DC reading. 
+
+Step 5: Take the voltage drop readings across each resistor by connecting the DMM in parallel with the circuit component you are measuring. Reference Figure 4 if you would like to see how this can be done. 
+
+Step 6: The next step of the lab is to measure the current that is flowing through the circuit. This can be done by interrupting the circuit and placing the DMM in series with the circuit. You must connect the DMM leads to the COM (black lead) and mA, microA setting for the red lead. Make sure to turn off the DMM before doing this so you do not burn up the DMM. Am image below shows the settings and an example reading for the circuit. 
+
+Part 2-Parallel Circuit
 
 
  
+
+Step 5: 
+
 # Test Equipment
 1. Fluke 87 V DMM
 2. Oscilloscope Tektronix TS2012
