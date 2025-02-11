@@ -42,14 +42,44 @@ Figure 4: This image shows how to connect the DMM and DC power supply to the sol
 
 Step 5: Take the voltage drop readings across each resistor by connecting the DMM in parallel with the circuit component you are measuring. Reference Figure 4 if you would like to see how this can be done. 
 
-Step 6: The next step of the lab is to measure the current that is flowing through the circuit. This can be done by interrupting the circuit and placing the DMM in series with the circuit. You must connect the DMM leads to the COM (black lead) and mA, microA setting for the red lead. Make sure to turn off the DMM before doing this so you do not burn up the DMM. Am image below shows the settings and an example reading for the circuit. 
+Step 6: The next step of the lab is to measure the current that is flowing through the circuit. This can be done by interrupting the circuit and placing the DMM in series with the circuit. You must connect the DMM leads to the COM (black lead) and mA, microA setting for the red lead. Make sure to turn off the DMM before doing this so you do not burn up the DMM.  
 
 Part 2-Parallel Circuit
 
+Step 7: The first step of the parallel circuit section is to measure the resistor values using the DMM in order to make sure the resistors are close to the expected value. 
 
- 
+Step 8: Next, using the breadboard, build the circuit that is in the image below. Make sure to connect the resistors correctly and also the power supply and ground. 
 
-Step 5: 
+<img width="427" alt="image" src="https://github.com/user-attachments/assets/c24f2c05-23c1-4062-8ab1-881a349d6a9e" />
+
+Figure 5: Circuit that needs to be built on the breadboard
+
+Step 8: Use the DMM to verify that the DC Power Supply System is within 0.1V of the stated voltage on the Power Supply. You can do this by connect the leads of the Power supply to the DMM (red to red and black to black) and setting the dial to DC voltage (V with the straight line then press the yellow button). Make sure the leads on the DMM are connected to the black COM port and the VOhms port. 
+
+Step 9: Step 9 involves measuring the current through each of the resistors in the circuit. This can be done by interrupting the circuit at the component you want to measure and connecting the DMM to the circuit. A picture below shows the DMM and the interruption of the circuit. 
+
+<img width="610" alt="image" src="https://github.com/user-attachments/assets/94e606d4-0ce7-4ae4-9ac2-9dd641ac7396" />
+
+Figure 6: Shows how to interrupt the circuit to read the current at the different resistors. 
+
+Part 2.2-KVL
+
+Step 10: Step 10 involves measuring the voltages across all of the resistors in the parallel circuit in figure 5. In order to do this, you must connect the DMM in parallel with the circuit to read the voltage drop for each resistor. This can be done by connecting one end of the DMM to one leg of the resistor and the other end of the DMM to the other leg of the resistor. Make sure the DMM is connected to the COM and VOhm port and the dial is selected to the V with the straight line and the is set to read DC (clicking yellow button). 
+
+Step 11: Calculate the expected voltage drop for each resistor using Ohm's law and the currents recorded in the table. The formula for Ohm's Law is V = I*R where V is the voltage drop in volts, I is the current in amps, and R is the resistance in Ohms. 
+
+Part 2.3 - Thevenin and Norton 
+Step 12: This step relates to Thevenin's theorem which allows us to simplify the circuit but still have it be equivalent. For this step, you will remove R5 (refer to figure 5). A picture of the new circuit is below. 
+
+<img width="337" alt="image" src="https://github.com/user-attachments/assets/4ff7a09b-a751-4545-ae88-03afefe41fe5" />
+
+Figure 7: Image of the Thevenin circuit. 
+
+Step 13: Measure the voltage across R4, by placing the DMM in parallel with the resistor. Therefore, connect one end of the DMM to the leg of the resistor and the other end of the DMM to the other leg of the resistor. This value is the same as the VTH. 
+
+Step 14: Using the DMM in current mode, connect it to the terminals of R4 to short circuit the load terminals, and measure the Norton Current (IN). 
+
+Step 15: Remove the Power Supply Leads from the circuit and replace them with one wire joining the disconnected end of R1 with the disconnected ends of R3 or R4. Then, measure the equivalent resistance for the whole circuit using the DMM. 
 
 # Test Equipment
 1. Fluke 87 V DMM
