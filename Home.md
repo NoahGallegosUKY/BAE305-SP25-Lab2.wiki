@@ -124,6 +124,8 @@ Results from Part 2-Parallel Circuit
 | V4       | 3.537 V        | 3.08 V              |
 | -------- | ------------   | ------------------- |
 
+Results for the Power 
+
 Results from Part 2-Parallel Circuit
 | -------- | Measured Value | Calculated |
 | -------- | ------------   | -----------|
